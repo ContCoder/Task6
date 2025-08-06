@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ILearning\\Task6\\Task6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\controllers\\presentationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\controllers\\presentationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\hubs\\presentationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\hubs\\presentationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\task6.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\task6.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\appdbcontext\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\appdbcontext\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|d:\\ilearning\\task6\\task6\\task6\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED1ED1CD-32E8-4C51-A044-85DD6C30F0BE}|Task6\\Task6.csproj|solutionrelative:task6\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Task6",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\Task6.csproj",
+              "RelativeDocumentMoniker": "Task6\\Task6.csproj",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\Task6.csproj",
+              "RelativeToolTip": "Task6\\Task6.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T04:33:52.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PresentationController.cs",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\Controllers\\PresentationController.cs",
+              "RelativeDocumentMoniker": "Task6\\Controllers\\PresentationController.cs",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\Controllers\\PresentationController.cs",
+              "RelativeToolTip": "Task6\\Controllers\\PresentationController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T02:07:31.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PresentationHub.cs",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\Hubs\\PresentationHub.cs",
+              "RelativeDocumentMoniker": "Task6\\Hubs\\PresentationHub.cs",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\Hubs\\PresentationHub.cs",
+              "RelativeToolTip": "Task6\\Hubs\\PresentationHub.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T02:01:31.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\Program.cs",
+              "RelativeDocumentMoniker": "Task6\\Program.cs",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\Program.cs",
+              "RelativeToolTip": "Task6\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:45:36.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\AppDbContext\\Context.cs",
+              "RelativeDocumentMoniker": "Task6\\AppDbContext\\Context.cs",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\AppDbContext\\Context.cs",
+              "RelativeToolTip": "Task6\\AppDbContext\\Context.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:31:10.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ILearning\\Task6\\Task6\\Task6\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Task6\\Models\\User.cs",
+              "ToolTip": "D:\\ILearning\\Task6\\Task6\\Task6\\Models\\User.cs",
+              "RelativeToolTip": "Task6\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T04:28:12.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
